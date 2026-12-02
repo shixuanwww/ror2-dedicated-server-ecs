@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tar.gz
+*.zip
+
+# 绝不要提交：游戏文件、补丁后的 DLL、凭据
+*.dll
+*.exe
+.env
+*.pem
+*.key
+id_rsa*
